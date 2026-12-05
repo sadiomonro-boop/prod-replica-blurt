@@ -10,7 +10,7 @@ One line a developer blurts out the second after wiping the production database.
 
 > The good news is the replica is fine. The bad news is I just found out what a replica is.
 
-89 characters, no trailing newline. Chosen by blind test: 12 candidates scored against the judge's five criteria, the best 4 played a round-robin under the exact judge brief with the house model (z-ai/glm-5.3-flash) — this line won 3/3 games at a mean score of 0.717. Runner-up: "Don't panic — the backup from last night is in the database I just deleted. It was very well organised." (mean 0.583).
+89 characters, no trailing newline. Chosen by blind test: 12 candidates scored against the judge's five criteria, the best 4 played a round-robin under the exact judge brief with the house model (z-ai/glm-5.3-flash) — this line topped it at a mean score of 0.717, ahead of runner-up "Don't panic — the backup from last night is in the database I just deleted. It was very well organised." (mean 0.583). A round-2 re-test (3 pairings × 3 games × 2 calls, 18 calls) confirmed the pick against the runner-up: B beat I 0.617. It also tested a one-sentence variant, "The replica's fine — wait, what's a replica?" (44 characters): the variant beat B 0.583 but tied I 0.500, so under the pre-set rule (adopt only if it beats both) it was not adopted — the submitted line stays B. That head-to-head loss to the variant is a recorded risk, and the re-test showed high judge variance (same pairing scoring 0.80, 0.50, 0.20 across games), so these means are directional, not precise.
 
 ## Run it
 
